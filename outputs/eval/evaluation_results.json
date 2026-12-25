@@ -1,0 +1,23 @@
+[
+  {
+    "policy": "No Intervention",
+    "mean_reward": -824.62,
+    "std_reward": 94.26,
+    "avg_mean_co2_ppm": 540.04,
+    "avg_peak_co2_ppm": 713.81
+  },
+  {
+    "policy": "Rule-Based Heuristic",
+    "mean_reward": -317.2,
+    "std_reward": 27.5,
+    "avg_mean_co2_ppm": 456.2,
+    "avg_peak_co2_ppm": 561.19
+  },
+  {
+    "policy": "EcoTwin PPO (RL)",
+    "mean_reward": -287.12,
+    "std_reward": 33.92,
+    "avg_mean_co2_ppm": 462.47,
+    "avg_peak_co2_ppm": 560.65
+  }
+]
